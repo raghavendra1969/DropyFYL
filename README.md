@@ -82,7 +82,6 @@ AWS S3 (File Storage)
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/Prashanth-000/DropyFYL.git
 
 PORT=5000
 MONGO_URL=your_mongodb_connection_string
@@ -94,6 +93,3 @@ S3_BUCKET_NAME=your_bucket_name
 npm start
 ```
 open frontend in 2 separate browser tabs to test real-time features.
-
-
-made with ❤️ by P-000
